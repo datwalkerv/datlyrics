@@ -14,6 +14,7 @@ export function renderIcon(size: number) {
         </svg>
       </div>
     ),
-    { width: size, height: size },
+    // Rendering is CPU-heavy and the mark never changes: let the CDN keep it.
+    { width: size, height: size, headers: { "Cache-Control": "public, max-age=31536000, s-maxage=31536000, immutable" } },
   );
 }

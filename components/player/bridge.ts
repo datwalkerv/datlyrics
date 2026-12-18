@@ -4,7 +4,7 @@ import { PLAYER_ORIGIN } from "@/lib/site";
 
 /**
  * Stands in for `YT.Player`, with the subset `useYouTubePlayer` uses. The real player runs in
- * app/embed (on PLAYER_ORIGIN in production): commands go to it as messages, and it reports its
+ * public/embed.html at /embed (on PLAYER_ORIGIN in production): commands go to it as messages, and it reports its
  * state back, which the getters answer from.
  */
 type Snap = {
